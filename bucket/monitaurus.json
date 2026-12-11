@@ -1,0 +1,17 @@
+{
+    "version": "1.2.0",
+    "description": "Eats every event stream, spits out only what you want - token-free event waiting for AI agents",
+    "homepage": "https://github.com/peter-trerotola/monitaurus",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/peter-trerotola/monitaurus/releases/download/v1.2.0/monitaurus_1.2.0_windows_amd64.zip",
+            "hash": "e36002558840974124f919e1cc7c978fa438bfc87d797744461ae0357b29b97b"
+        },
+        "arm64": {
+            "url": "https://github.com/peter-trerotola/monitaurus/releases/download/v1.2.0/monitaurus_1.2.0_windows_arm64.zip",
+            "hash": "cbd2ca40ddd354cc719522009ba1a6c15e1a432e8a8d0f2e5da759b480a64e9a"
+        }
+    },
+    "bin": "monitaurus.exe"
+}
